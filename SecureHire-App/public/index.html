@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SecureHire — Apply with confidence</title>
+<meta name="description" content="SecureHire is a verified job portal that protects applicant data at every step of hiring.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23b6842e' d='M12 1l8 3v6c0 5.2-3.4 9.9-8 11-4.6-1.1-8-5.8-8-11V4l8-3z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav" aria-label="Primary">
+    <a href="index.html" class="brand">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 1l8 3v6c0 5.2-3.4 9.9-8 11-4.6-1.1-8-5.8-8-11V4l8-3z" fill="#16223f"/><path d="M8.5 12.2l2.3 2.3 4.7-4.9" stroke="#f3f4f1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="brand-word">SecureHire</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round"/></svg>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="jobs.html">Browse jobs</a></li>
+      <li><a href="track-applications.html">Track applications</a></li>
+      <li id="navPostJob" hidden><a href="post-job.html">Post a job</a></li>
+      <li id="navLoginItem"><a href="login.html">Log in</a></li>
+    </ul>
+    <div class="nav-actions" id="navActions">
+      <a href="login.html" class="btn btn--sm btn--outline">Log in</a>
+      <a href="jobs.html" class="btn btn--sm btn--brass"><span class="btn-full-label">Browse jobs</span></a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <h1>Job hunting shouldn't cost you your privacy.</h1>
+        <p class="lede">SecureHire connects applicants with employers who've been reviewed before they ever post a role — and only asks for the information a job actually needs.</p>
+        <div class="hero-actions">
+          <a href="jobs.html" class="btn btn--brass">Browse open roles</a>
+          <a href="login.html" class="btn btn--outline">Create your profile</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>Verified</strong><span>Every recruiter account reviewed</span></div>
+          <div><strong>Minimal</strong><span>Only the data a role needs</span></div>
+          <div><strong>Logged</strong><span>Every hiring action recorded</span></div>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <h3>Why applicants choose SecureHire</h3>
+        <ul>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4L19 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>No CV forwarded to strangers — you apply directly to the employer on record.</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4L19 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Your profile shows recruiters only what's relevant to the role you apply for.</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4L19 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Track every application's status instead of waiting on an email that never comes.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section--band">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Built for trust, not just applications</h2>
+        <p>Most job boards optimise for volume. SecureHire optimises for the safety of the people using it.</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l7 3v5c0 5-3 9-7 10-4-1-7-5-7-10V5l7-3z"/><path d="M9 11.5l2 2 4-4.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Verified employers</h3>
+          <p>Every recruiter account is reviewed by our team before a single job listing goes live.</p>
+        </div>
+        <div class="feature-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3a4 4 0 0 1 4 4v3H8V7a4 4 0 0 1 4-4z"/><rect x="5" y="10" width="14" height="10" rx="1"/></svg>
+          <h3>Data minimisation</h3>
+          <p>We collect what a role genuinely requires — nothing is asked for "just in case."</p>
+        </div>
+        <div class="feature-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V6a2 2 0 0 1 2-2h8l6 6v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M13 4v5h5M9 13h6M9 16h6"/></svg>
+          <h3>An accountable record</h3>
+          <p>Status changes and hiring decisions are logged, so outcomes can always be explained.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <h2>How applying works</h2>
+        <p>Three steps, built around what an applicant actually needs to do.</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>Build your profile</h3>
+          <p>Add your experience once. We'll only surface the parts that matter to each employer.</p>
+        </li>
+        <li>
+          <h3>Apply in a click</h3>
+          <p>No re-typing your CV into a form. Apply to a verified listing in seconds.</p>
+        </li>
+        <li>
+          <h3>Track every step</h3>
+          <p>See where your application stands, from submitted to shortlisted to decided.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="wrap">
+      <div>
+        <h2>Ready to find a role worth applying for?</h2>
+        <p>Open positions from employers who've already been checked.</p>
+      </div>
+      <a href="jobs.html" class="btn btn--brass">Browse open roles</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>SecureHire</h4>
+        <p>A secure job portal built for the Pakistani job market — connecting applicants, recruiters, interviewers and HR teams around one accountable hiring process.</p>
+      </div>
+      <div>
+        <h4>Applicants</h4>
+        <ul>
+          <li><a href="jobs.html">Browse open roles</a></li>
+          <li><a href="login.html">Create a profile</a></li>
+          <li><a href="login.html">Log in</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Employers &amp; tracking</h4>
+        <ul>
+          <li><a href="post-job.html">Post a job (recruiters)</a></li>
+          <li><a href="track-applications.html">Track applications</a></li>
+          <li><a href="recruiter-dashboard.html">Recruiter dashboard</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 SecureHire </span>
+      <span>Access control is enforced by the server using signed JWTs.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
